@@ -1,0 +1,33 @@
+{
+  "name": "EL NINO",
+  "station": "Torbalı Aşım İstasyonu",
+  "season": "2027",
+  "count": 3,
+  "quota": 118,
+  "remaining": 115,
+  "updatedAt": "21.12.2026 22:04",
+  "status": "Otomatik güncelleme aktif",
+  "mares": [
+    {
+      "name": "MISS MIRASERTEL",
+      "owner": "İNCİ ARGUN",
+      "station": "TORBALI AŞIM İSTASYONU",
+      "lastCoveringDate": "",
+      "status": "ÇEKİLMEDİ"
+    },
+    {
+      "name": "MISS NILSU",
+      "owner": "EMİNE KILIÇ",
+      "station": "TORBALI AŞIM İSTASYONU",
+      "lastCoveringDate": "",
+      "status": "ÇEKİLMEDİ"
+    },
+    {
+      "name": "ŞANSLIKIZ",
+      "owner": "BİRSEN NUR ÜNLÜ YİĞİT",
+      "station": "TORBALI AŞIM İSTASYONU",
+      "lastCoveringDate": "",
+      "status": "ÇEKİLMEDİ"
+    }
+  ]
+}
