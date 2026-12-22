@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BABALARIN BABASI · EL NINO | 12 Saatte Bir Güncellenir</title>
+<meta name="description" content="BABALARIN BABASI EL NINO — Torbalı Aşım İstasyonu 2027 kısrak müracaat sayacı. 12 Saatte Bir Güncellenir." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="BABALARIN BABASI · EL NINO" />
+<meta property="og:description" content="12 Saatte Bir Güncellenir · Kısrak Müracaat Counter" />
+<meta property="og:url" content="https://yasarsapar-ops.github.io/el-nino-sayac/" />
+<meta property="og:image" content="https://yasarsapar-ops.github.io/el-nino-sayac/og-image.jpg?v=13" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="BABALARIN BABASI · EL NINO" />
+<meta name="twitter:description" content="12 Saatte Bir Güncellenir · Kısrak Müracaat Counter" />
+<meta name="twitter:image" content="https://yasarsapar-ops.github.io/el-nino-sayac/og-image.jpg?v=13" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+  :root {
+    --bg-deep: #04110c;
+    --card-bg: rgba(9, 29, 21, 0.88);
+    --card-border: rgba(245, 190, 46, 0.28);
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background:
+      radial-gradient(ellipse 90% 60% at 50% -10%, rgba(21, 88, 60, 0.55) 0%, transparent 65%),
+      radial-gradient(ellipse 60% 45% at 85% 95%, rgba(245, 190, 46, 0.10) 0%, transparent 60%),
+      linear-gradient(180deg, #071e15 0%, #04110c 55%, #020906 100%);
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  .font-cinzel { font-family: 'Cinzel', Georgia, serif; }
+  .gold-text {
+    background: linear-gradient(180deg, #fff6d6 0%, #f5be2e 55%, #c98e12 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .digit-tile {
+    position: relative;
+    background: linear-gradient(180deg, #102a1f 0%, #07150f 49%, #030b08 50%, #0a1f16 100%);
+    border: 1px solid rgba(245, 190, 46, 0.42);
+    box-shadow:
+      0 14px 36px rgba(0, 0, 0, 0.55),
+      inset 0 1px 0 rgba(255, 240, 190, 0.18),
+      inset 0 -10px 24px rgba(0, 0, 0, 0.5);
+  }
+  .digit-tile::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 1px;
+    background: rgba(0, 0, 0, 0.65);
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05);
+  }
+  .hero-photo-wrap {
+    border: 1.5px solid rgba(245, 190, 46, 0.48);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+  }
+  .panel-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+  }
+</style>
+</head>
+<body class="flex items-center justify-center min-h-screen px-4 py-8">
+  <main class="w-full max-w-md mx-auto space-y-4">
+    <section class="panel-card rounded-3xl p-5 sm:p-6 text-center">
+      <p class="inline-block px-3.5 py-1 rounded-full text-xs sm:text-sm font-extrabold tracking-[0.18em] uppercase mb-2" style="font-family:'Inter',sans-serif; color:#ffffff; background:rgba(16,185,129,0.24); border:1.5px solid #34d399; text-shadow:0 1px 2px rgba(0,0,0,0.75);">
+        BABALARIN BABASI
+      </p>
+      <h1 id="stallionName" class="font-cinzel text-3xl sm:text-4xl font-extrabold tracking-[0.08em] gold-text leading-tight">
+        EL NINO
+      </h1>
+      <p id="stationName" class="text-xs sm:text-sm font-medium text-sky-300 tracking-wide mt-1">
+        Torbalı Aşım İstasyonu
+      </p>
+
+      <div class="hero-photo-wrap relative rounded-2xl overflow-hidden mt-5 bg-black aspect-square">
+        <img
+          src="el-nino.jpg"
+          alt="EL NINO - Babaların Babası"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/75 to-transparent pointer-events-none"></div>
+        <div class="absolute bottom-2.5 inset-x-3 flex items-center justify-between text-[11px] font-semibold text-amber-100/95">
+          <span id="seasonBadge">2027 Aşım Sezonu</span>
+          <span id="quotaBadge" class="px-2 py-0.5 rounded-full bg-black/55 border border-amber-400/40 text-amber-300">Kontenjan: 118</span>
+        </div>
+      </div>
+
+      <div class="mt-6">
+        <p class="text-[11px] font-semibold tracking-[0.2em] uppercase text-emerald-200/75 mb-3">
+          MÜRACAAT EDEN KISRAK
+        </p>
+
+        <div id="digitContainer" class="flex items-center justify-center gap-2.5 sm:gap-3" aria-live="polite">
+          <div class="digit-tile w-20 h-28 sm:w-24 sm:h-32 rounded-2xl flex items-center justify-center">
+            <span class="relative z-10 font-cinzel text-6xl sm:text-7xl font-extrabold gold-text leading-none">0</span>
+          </div>
+          <div class="digit-tile w-20 h-28 sm:w-24 sm:h-32 rounded-2xl flex items-center justify-center">
+            <span class="relative z-10 font-cinzel text-6xl sm:text-7xl font-extrabold gold-text leading-none">0</span>
+          </div>
+          <div class="digit-tile w-20 h-28 sm:w-24 sm:h-32 rounded-2xl flex items-center justify-center">
+            <span class="relative z-10 font-cinzel text-6xl sm:text-7xl font-extrabold gold-text leading-none">3</span>
+          </div>
+        </div>
+
+        <div class="mt-5 text-left">
+          <div class="flex items-center justify-between text-xs mb-1.5">
+            <span class="text-emerald-100/75">Kontenjan Doluluğu</span>
+            <span id="quotaSummary" class="font-semibold text-amber-300">3 / 118 (%2,5)</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-black/50 border border-emerald-500/25 overflow-hidden">
+            <div id="progressBar" class="h-full rounded-full transition-all duration-500" style="width: 2.5%; background: linear-gradient(90deg, #c98e12, #f5be2e, #fde68a);"></div>
+          </div>
+          <div class="flex items-center justify-between text-[11px] text-emerald-100/65 mt-2">
+            <span id="remainingText">115 boş sıfat</span>
+            <span class="font-semibold text-emerald-300">12 Saatte Bir Güncellenir</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Müracaat Eden Kısraklar Detay -->
+      <div class="mt-6 pt-5 border-t border-white/10 text-left">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-xs font-bold tracking-[0.14em] uppercase text-amber-300">
+            Müracaat Eden Kısraklar
+          </h2>
+          <span id="mareCountBadge" class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-200">
+            3 Kısrak
+          </span>
+        </div>
+        <div id="mareList" class="space-y-2">
+          <!-- JS renders verified mares from data.json -->
+        </div>
+      </div>
+
+      <div class="mt-5 pt-4 border-t border-white/10 text-xs font-semibold text-emerald-300/90 flex items-center justify-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>12 Saatte Bir Güncellenir</span>
+      </div>
+    </section>
+  </main>
+
+<script>
+  (function () {
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, function (c) {
+        return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+      });
+    }
+
+    function renderMares(mares) {
+      const list = document.getElementById('mareList');
+      const badge = document.getElementById('mareCountBadge');
+      const arr = Array.isArray(mares) ? mares : [];
+      badge.textContent = `${arr.length} Kısrak`;
+
+      if (arr.length === 0) {
+        list.innerHTML = '<div class="text-xs text-emerald-100/60 text-center py-3 rounded-xl bg-black/25 border border-white/5">Henüz müracaat kaydı yok.</div>';
+        return;
+      }
+
+      list.innerHTML = arr
+        .map((m, idx) => {
+          const status = (m.status || 'BEKLENİYOR').toUpperCase();
+          const isCovered = status.includes('GEBE') || (status.includes('ÇEKİLDİ') && !status.includes('ÇEKİLMEDİ'));
+          const pillStyle = isCovered
+            ? 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40'
+            : 'bg-amber-500/15 text-amber-200 border-amber-400/35';
+          return `<div class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-black/35 border border-white/10">
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-white tracking-wide truncate">${idx + 1}. ${escapeHtml(m.name)}</div>
+              <div class="text-[11px] text-sky-200/80 truncate mt-0.5">${escapeHtml(m.owner || '-')}</div>
+            </div>
+            <span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full border ${pillStyle}">${escapeHtml(status)}</span>
+          </div>`;
+        })
+        .join('');
+    }
+
+    function render(data) {
+      const count = Math.max(0, Math.min(999, Number(data.count) || 0));
+      const quota = Math.max(1, Number(data.quota) || 118);
+
+      document.getElementById('stallionName').textContent = data.name || 'EL NINO';
+      document.getElementById('stationName').textContent = data.station || 'Torbalı Aşım İstasyonu';
+      document.getElementById('seasonBadge').textContent = `${data.season || '2027'} Aşım Sezonu`;
+      document.getElementById('quotaBadge').textContent = `Kontenjan: ${quota}`;
+
+      const digits = String(Math.floor(count)).padStart(3, '0').split('');
+      document.getElementById('digitContainer').innerHTML = digits
+        .map(
+          (d) =>
+            `<div class="digit-tile w-20 h-28 sm:w-24 sm:h-32 rounded-2xl flex items-center justify-center">
+              <span class="relative z-10 font-cinzel text-6xl sm:text-7xl font-extrabold gold-text leading-none select-none">${d}</span>
+            </div>`
+        )
+        .join('');
+
+      const pct = Math.min(100, (count / quota) * 100);
+      const pctStr = pct.toFixed(1).replace('.', ',');
+      const remaining = typeof data.remaining === 'number' ? data.remaining : Math.max(0, quota - count);
+
+      document.getElementById('quotaSummary').textContent = `${count} / ${quota} (%${pctStr})`;
+      document.getElementById('progressBar').style.width = `${pct}%`;
+      document.getElementById('remainingText').textContent =
+        remaining > 0 ? `${remaining} boş sıfat` : 'Kontenjan doldu';
+
+      renderMares(data.mares);
+    }
+
+    async function loadData() {
+      try {
+        const res = await fetch(`data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        render(data);
+      } catch (err) {
+        // Keep current visible values silently
+      }
+    }
+
+    loadData();
+    setInterval(loadData, 5 * 60 * 1000);
+  })();
+</script>
+</body>
+</html>
